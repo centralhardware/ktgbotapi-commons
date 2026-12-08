@@ -12,7 +12,7 @@ val ktorVersion = "3.6.1"
 dependencies {
     implementation("org.apache.commons:commons-lang3:3.22.0")
 
-    api("dev.inmo:kslog:2.1.0")
+    api("dev.inmo:kslog:2.2.0")
     api("dev.inmo:tgbotapi:$ktgbotapiVersion")
     api("io.ktor:ktor-client-okhttp:$ktorVersion")
     api(project(":ktgbotapi-conversation"))
