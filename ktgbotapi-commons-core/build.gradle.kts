@@ -6,7 +6,7 @@ plugins {
 
 group = "me.centralhardware"
 
-val ktgbotapiVersion = "37.1.0"
+val ktgbotapiVersion = "38.0.0"
 val ktorVersion = "3.6.2"
 
 dependencies {
