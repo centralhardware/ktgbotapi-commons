@@ -66,6 +66,7 @@ fun ContentMessage<MessageContent>.format(): String? = when (val messageContent 
     is StoryContent -> "${messageContent.story}"
     is TextContent -> "$messageContent"
     is VenueContent -> "${messageContent.venue}"
+    is WidgetContent -> "$messageContent"
     else -> {
         KSLog.info("Unknown content type: ${messageContent?.javaClass?.simpleName}")
         null
