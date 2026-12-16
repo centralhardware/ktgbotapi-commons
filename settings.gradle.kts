@@ -1,7 +1,6 @@
 pluginManagement {
     repositories {
-        mavenCentral()
-        gradlePluginPortal()
+        maven("https://maven.centralhardware.me/public")
     }
 }
 
