@@ -98,7 +98,7 @@ Configuration:
 ### Docker
 
 The Jib Gradle plugin cannot emit a `HEALTHCHECK` instruction, so the images add it in a thin layer
-on top of the Jib output (see `Dockerfile` and `.github/workflows/jib.yml` in the bots that use this
+on top of the Jib output (see `Dockerfile` and `.github/workflows/build.yml` in the bots that use this
 library):
 
 ```dockerfile
